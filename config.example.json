@@ -1,0 +1,62 @@
+{
+  "_comment": "Azure OpenAI Form Automation - Example Configuration File",
+  "_usage": "Copy this file to config.json and customize the values for your needs",
+  
+  "formUrl": "https://example.com/azure-openai-form",
+  "_formUrl_description": "The URL of the Azure OpenAI Services Limited Access Application form to automate",
+  
+  "timeouts": {
+    "pageLoad": 30000,
+    "_pageLoad_description": "Maximum time in milliseconds to wait for the form page to load (default: 30000)",
+    
+    "submission": 30000,
+    "_submission_description": "Maximum time in milliseconds to wait for form submission to complete (default: 30000)",
+    
+    "fieldInteraction": 5000,
+    "_fieldInteraction_description": "Maximum time in milliseconds to wait for individual field interactions (default: 5000)"
+  },
+  
+  "outputDirectory": "./results",
+  "_outputDirectory_description": "Directory path where submission results will be stored as JSON files (default: ./results)",
+  
+  "browserOptions": {
+    "headless": true,
+    "_headless_description": "Run browser in headless mode (true) or with visible UI (false) for debugging (default: true)",
+    
+    "slowMo": 0,
+    "_slowMo_description": "Slow down browser operations by specified milliseconds for debugging (default: 0)",
+    
+    "viewport": {
+      "width": 1280,
+      "height": 720,
+      "_viewport_description": "Browser viewport dimensions in pixels (default: 1280x720)"
+    }
+  },
+  
+  "retryPolicy": {
+    "maxRetries": 3,
+    "_maxRetries_description": "Maximum number of retry attempts for failed page loads or submissions (default: 3)",
+    
+    "retryDelay": 1000,
+    "_retryDelay_description": "Delay in milliseconds between retry attempts (default: 1000)"
+  },
+  
+  "logging": {
+    "level": "info",
+    "_level_description": "Logging level: 'debug', 'info', 'warn', or 'error' (default: info)",
+    
+    "logFile": "./logs/app.log",
+    "_logFile_description": "Path to the log file where application logs will be written (default: ./logs/app.log)"
+  },
+  
+  "pauseAfterSubmit": 10000,
+  "_pauseAfterSubmit_description": "Milliseconds to pause after clicking submit button for visual verification (default: 0, set to 10000 for 10 seconds)",
+  
+  "_notes": [
+    "All timeout values are in milliseconds",
+    "CLI arguments will override these configuration values",
+    "The outputDirectory and log file directories will be created automatically if they don't exist",
+    "Set browserOptions.headless to false and increase slowMo for debugging form interactions",
+    "Increase timeout values if working with slow network connections"
+  ]
+}

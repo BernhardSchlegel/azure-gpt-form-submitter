@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Build output
+dist/
+
+# Test coverage
+coverage/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Results
+results/
+*.json.results
+
+# Configuration with sensitive data
+config.json
+
+# CSV files with real data
+test-batch.csv
+Subscriptions_Extracted.csv
+*.csv
+!test-batch.csv.sample
